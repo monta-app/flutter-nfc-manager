@@ -1,3 +1,19 @@
+## 4.4.0
+
+* Fix automatic polling restarts when `invalidateAfterFirstReadIos` (or `invalidateAfterFirstRead` on `tagSessionBegin`) is false to wait for asynchronous tag callbacks. Do not restart after a failed callback, a session change, or a manual polling restart.
+
+## 4.3.0
+
+* **Breaking:** Rename `NfcReaderErrorCodeIos.readerSessionInvalidationErrorFirstNDEFTagRead` to `readerSessionInvalidationErrorFirstNdefTagRead`.
+* Add missing iOS NFC reader error codes.
+* Fix iOS session cleanup and callbacks from previous sessions.
+* Fix crashes caused by invalid APDU and ISO 15693 command arguments on iOS.
+
+## 4.2.0
+
+* Add Swift Package Manager support.
+* Bump dependencies.
+
 ## 4.1.1
 
 * Avoid iOS SDK version constraints caused by the addition of `NFCReaderError.Code`.
